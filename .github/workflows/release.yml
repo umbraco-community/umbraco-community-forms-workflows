@@ -2,7 +2,7 @@ name: Umbraco.Community.Forms.Workflows - Release
 
 on:
   push:
-    branches: [ release/* ] 
+    branches: [ release/* ]
 env:
   PLUGIN_PROJECT: src/Umbraco.Community.Forms.Workflows/Umbraco.Community.Forms.Workflows.csproj
   CLIENT_PROJECT: src/Umbraco.Community.Forms.Workflows/Client
