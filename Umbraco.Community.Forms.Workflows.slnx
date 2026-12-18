@@ -5,7 +5,7 @@
     <Platform Name="x86" />
   </Configurations>
   <Folder Name="/src/">
-    <Project Path="src/Forms.Testv18/Forms.Testv18.csproj" />
+    <Project Path="src/Forms.Testv19/Forms.Testv19.csproj" />
     <Project Path="src/Umbraco.Community.Forms.Workflows/Umbraco.Community.Forms.Workflows.csproj" />
   </Folder>
 </Solution>

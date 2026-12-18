@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk.Razor">
   <PropertyGroup>
-		<TargetFrameworks>net10.0</TargetFrameworks>
+		<TargetFrameworks>net11.0</TargetFrameworks>
 		<Nullable>enable</Nullable>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<AddRazorSupportForMvc>true</AddRazorSupportForMvc>
@@ -16,25 +16,25 @@
 
 	<!-- NuGet package metadata -->
 	<PropertyGroup>
-		<Version>18.0.0</Version>
+		<Version>19.0.0</Version>
 		<Description>
 			Umbraco Forms Workflows by the community, includes mailing list workflows for Campaign Monitor, Mailcoach, MailChimp and MailerLite
 		</Description>
 		<Company>Your IT Group</Company>
 		<Product>Umbraco.Community.Forms.Workflows</Product>
 		<Authors>Robert Foster-Williams</Authors>
-		<Copyright>Copyright © 2025 $(Company)</Copyright>
+		<Copyright>Copyright © 2026 $(Company)</Copyright>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
-		<PackageProjectUrl>https://github.com/YourITGroup/our-umbraco-forms-workflows</PackageProjectUrl>
+		<PackageProjectUrl>https://github.com/umbraco-community/umbraco-community-forms-workflows</PackageProjectUrl>
 		<PackageIcon>Subscribe_logo.png</PackageIcon>
 		<PackageIconUrl>
-			https://raw.githubusercontent.com/YourITGroup/our-umbraco-forms-workflows/main/GithubFiles/Logo/Subscribe_logo.png</PackageIconUrl>
-		<PackageProjectUrl>https://github.com/YourITGroup/our-umbraco-forms-workflows</PackageProjectUrl>
-		<RepositoryUrl>https://github.com/YourITGroup/our-umbraco-forms-workflows</RepositoryUrl>
+			https://raw.githubusercontent.com/umbraco-community/umbraco-community-forms-workflows/main/GithubFiles/Logo/Subscribe_logo.png</PackageIconUrl>
+		<PackageProjectUrl>https://github.com/umbraco-community/umbraco-community-forms-workflows</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/umbraco-community/umbraco-community-forms-workflows</RepositoryUrl>
 		<RepositoryType>git</RepositoryType>
 		<PackageTags>umbraco umbraco-marketplace forms</PackageTags>
 		<PackageRequireLicenseAcceptance>False</PackageRequireLicenseAcceptance>
-		<PackageReleaseNotes>Upgraded to support Umbraco 18. Migrated the management API OpenAPI registration to Microsoft.AspNetCore.OpenApi.</PackageReleaseNotes>
+		<PackageReleaseNotes>Upgraded to support Umbraco 19 and Umbraco Forms 19 on .NET 11. The backoffice client uses Umbraco 19's cookie authentication.</PackageReleaseNotes>
 		<PackageReadmeFile>README.nuget.md</PackageReadmeFile>
 		<IncludeSymbols>true</IncludeSymbols>
 		<SymbolPackageFormat>snupkg</SymbolPackageFormat>
@@ -42,8 +42,8 @@
 
 	<ItemGroup>
 		<PackageReference Include="campaignmonitor-api" Version="6.0.2" />
-		<PackageReference Include="MailChimp.Net.V3" Version="5.7.0" />
-		<PackageReference Include="Umbraco.Forms.Core.Providers" Version="[18.0.0,19)" />
+		<PackageReference Include="MailChimp.Net.V3" Version="5.8.2" />
+		<PackageReference Include="Umbraco.Forms.Core.Providers" Version="[19.0.0,20)" />
 	</ItemGroup>
 
 	<ItemGroup>
