@@ -13,7 +13,7 @@ Available workflows include:
 
 ## Compatibility
 
-This version targets **Umbraco 18** and **Umbraco Forms 18** (.NET 10). For Umbraco 17, use the `17.x` releases.
+This version targets **Umbraco 19** and **Umbraco Forms 19** (.NET 11). For Umbraco 18, use the `18.x` releases; for Umbraco 17, the `17.x` releases.
 
 ## Configuration
 

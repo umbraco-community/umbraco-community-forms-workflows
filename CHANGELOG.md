@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [19.0.0] - 2026-12-18
+
+### Changed
+- Upgraded to support Umbraco 19 and Umbraco Forms 19 on .NET 11 (`Umbraco.Forms.Core.Providers` `[19.0.0,20)`)
+- The backoffice client uses Umbraco 19's cookie authentication: the entry point hands the generated API client to `UMB_AUTH_CONTEXT.configureClient`, which sends the back-office cookie and binds the back office's response interceptors, in place of the bearer-token interceptor Umbraco 19 removes
+- Updated the backoffice client to `@umbraco-cms/backoffice` 19, Vite 8.4 and Prettier 3.10; `cross-spawn`, `js-yaml` and `semver` are overridden to patched releases under `@hey-api/openapi-ts`
+- `MailChimp.Net.V3` 5.8.2
+- The package's project and repository links point at `umbraco-community/umbraco-community-forms-workflows` (they named a repository that no longer exists)
+- The test site is now `Forms.Testv19` (Umbraco 19.0.0, Umbraco Forms 19.0.1, uSync 19)
+
 ## [18.0.0] - 2026-06-29
 
 ### Changed
